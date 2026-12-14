@@ -15,7 +15,7 @@ and connects to your live Blender session through MCP for interactive work.
 ## Mac setup (about 5 minutes, once)
 
 ```bash
-git clone https://github.com/<you>/blender-pipeline.git ~/blender-pipeline
+git clone https://github.com/andrewaugust4-design/blender-pipeline.git ~/blender-pipeline
 cd ~/blender-pipeline
 bash mac/setup_mac.sh
 ```
